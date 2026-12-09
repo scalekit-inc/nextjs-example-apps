@@ -33,7 +33,7 @@ export async function POST(request: NextRequest) {
       },
     };
 
-    // Create user and membership using ScaleKit SDK
+    // Create user and membership using Scalekit SDK
     const { user } = await scalekit.user.createUserAndMembership(
       organizationId,
       userData
@@ -58,7 +58,7 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     console.error('Error inviting user:', error);
 
-    // Handle specific ScaleKit errors
+    // Handle specific Scalekit errors
     if (error instanceof Error) {
       if (error.message.includes('already exists')) {
         return NextResponse.json(

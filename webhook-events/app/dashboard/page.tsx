@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 export default function Dashboard() {
   const [events, setEvents] = useState([]);
   const [users, setUsers] = useState([]);
-  const [error, setError] = useState(null);
+  const [error, setError] = useState<string | null>(null);
   const [view, setView] = useState('events'); // New state to track which view is selected
 
   // Fetch data based on the selected view (events or users)
