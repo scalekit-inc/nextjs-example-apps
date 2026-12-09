@@ -23,8 +23,10 @@ class UserMockDB {
     const index = this.users.findIndex((u) => u.email === email);
 
     if (index !== -1) {
-      // Prevent updating the 'id' and 'email' properties
+      // Bind id and email so the rest object omits them. They are not written back.
       const { id, email: userEmail, ...dataToUpdate } = updatedData;
+      void id;
+      void userEmail;
 
       // Merge the filtered updated data with the existing user data
       this.users[index] = { ...this.users[index], ...dataToUpdate };

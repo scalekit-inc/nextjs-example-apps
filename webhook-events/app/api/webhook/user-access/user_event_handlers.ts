@@ -20,7 +20,9 @@ export async function processUserUpsert(event: Event): Promise<void> {
     console.log(`User with email ${email} updated.`);
   } else {
 
-    const { id, ...validUpdates } = updates; // Remove 'id' and pass only valid fields
+    // Bind id so the rest object omits it. createUser generates its own id.
+    const { id, ...validUpdates } = updates;
+    void id;
     await userDB.createUser({ email, ...validUpdates });
     console.log(`User with email ${email} created.`);
   }
