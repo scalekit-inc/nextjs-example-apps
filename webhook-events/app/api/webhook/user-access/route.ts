@@ -75,7 +75,7 @@ async function processEvent(event: any) {
 /**
  * Fetches all stored events.
  */
-export async function GET(req: NextRequest) {
+export async function GET() {
   try {
     const events = await eventMockDB.getAllEvents();
     return NextResponse.json({ message: 'Events retrieved', events }, { status: 200 });
