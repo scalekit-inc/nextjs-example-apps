@@ -2,19 +2,19 @@
 
 ## Overview
 
-This sample Next.js application demonstrates how to use Webhooks to register and listen for events from ScaleKit. It specifically focuses on handling the `scalekit.dir.user.create` event type.
+This sample Next.js application demonstrates how to use Webhooks to register and listen for events from Scalekit. It specifically focuses on handling the `scalekit.dir.user.create` event type.
 
 ![](./assets/screenshot.png)
 
 ## Features
 
 - Webhook endpoint registration
-- Event listening for ScaleKit events
+- Event listening for Scalekit events
 - Handling of `scalekit.dir.user.create` events
 
 ## Prerequisites
 
-- ScaleKit account (currently in Closed Beta) - [Request Invite](mailto:saif@scalekit.com)
+- A Scalekit account ([sign up](https://app.scalekit.com))
 - Node.js and npm installed
 - ngrok for exposing local server to the internet
 
@@ -30,19 +30,19 @@ This sample Next.js application demonstrates how to use Webhooks to register and
 
 1. Start the development server: `npm run dev`
 2. Expose the local server to the internet using ngrok: `ngrok http 3000`
-3. Update the webhook URL in the ScaleKit Dashboard:
+3. Update the webhook URL in the Scalekit Dashboard:
 
 - Go to Dashboard > Webhooks > + Add Webhook
 - Set the URL to your ngrok URL (e.g., `https://abc123.ngrok-free.app/api/webhook/user-access`)
 
 4. Test the webhook:
 
-- Use the "Test" button in the ScaleKit Dashboard, or
+- Use the "Test" button in the Scalekit Dashboard, or
 - Assign a user to a group in your directory
 
 ## Supported Event Types
 
-ScaleKit supports the following event types:
+Scalekit supports the following event types:
 
 - `scalekit.dir.sync.enable`
 - `scalekit.dir.sync.disable`
@@ -97,6 +97,6 @@ Here's an example of a `scalekit.dir.user.create` event:
 }
 ```
 
-For more information on implementing SCIM provisioning with ScaleKit, please visit our Directory Sync Quickstart Guide.
+For more information on implementing SCIM provisioning with Scalekit, please visit our Directory Sync Quickstart Guide.
 
 For access to the Closed Beta or any questions, please contact saif@scalekit.com.

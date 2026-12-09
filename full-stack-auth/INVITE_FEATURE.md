@@ -1,6 +1,6 @@
 # User Invitation Feature
 
-This feature allows authenticated users to invite new team members to join their organization using ScaleKit's user management APIs.
+This feature allows authenticated users to invite new team members to join their organization using Scalekit's user management APIs.
 
 ## Features
 
@@ -14,7 +14,7 @@ This feature allows authenticated users to invite new team members to join their
 
 ### POST `/api/invite`
 
-Creates a new user and adds them to the organization using ScaleKit's `createUserAndMembership` method.
+Creates a new user and adds them to the organization using Scalekit's `createUserAndMembership` method.
 
 **Request Body:**
 
@@ -104,7 +104,7 @@ The feature handles various error scenarios:
 - Invalid email format
 - User already exists
 - Network errors
-- ScaleKit API errors
+- Scalekit API errors
 
 ## Security
 
