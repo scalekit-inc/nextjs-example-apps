@@ -16,14 +16,14 @@ export async function GET(request: NextRequest) {
   const idToken = request.cookies.get(ID_TOKEN_COOKIE)?.value || '';
 
   try {
-    // Use ScaleKit SDK to generate logout URL with proper session termination
+    // Use Scalekit SDK to generate logout URL with proper session termination
     const logoutUrl = await scalekit.getLogoutUrl({
       idTokenHint: idToken || undefined,
       postLogoutRedirectUri: 'http://localhost:3000/',
       state: 'home',
     });
 
-    // Redirect to ScaleKit logout endpoint to invalidate session.
+    // Redirect to Scalekit logout endpoint to invalidate session.
     // DO NOT clear cookies before redirect URL is returned to the browser; clear on the next request.
     return NextResponse.redirect(logoutUrl);
   } catch {
