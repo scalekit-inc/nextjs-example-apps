@@ -4,7 +4,7 @@ import { ScalekitClient } from '@scalekit-sdk/node';
 import { processUserUpsert, processUserDelete } from './user_event_handlers';
 
 // Utility: Validate required environment variables
-const requiredEnvVars = ['SCALEKIT_ENV_URL', 'SCALEKIT_CLIENT_ID', 'SCALEKIT_CLIENT_SECRET', 'SCALEKIT_WEBHOOK_SECRET'];
+const requiredEnvVars = ['SCALEKIT_ENVIRONMENT_URL', 'SCALEKIT_CLIENT_ID', 'SCALEKIT_CLIENT_SECRET', 'SCALEKIT_WEBHOOK_SECRET'];
 requiredEnvVars.forEach((varName) => {
   if (!process.env[varName]) {
     throw new Error(`${varName} is required`);
@@ -13,7 +13,7 @@ requiredEnvVars.forEach((varName) => {
 
 // Initialize Scalekit client
 const scalekit = new ScalekitClient(
-  process.env.SCALEKIT_ENV_URL!,
+  process.env.SCALEKIT_ENVIRONMENT_URL!,
   process.env.SCALEKIT_CLIENT_ID!,
   process.env.SCALEKIT_CLIENT_SECRET!,
 );
@@ -75,7 +75,7 @@ async function processEvent(event: any) {
 /**
  * Fetches all stored events.
  */
-export async function GET(req: NextRequest) {
+export async function GET() {
   try {
     const events = await eventMockDB.getAllEvents();
     return NextResponse.json({ message: 'Events retrieved', events }, { status: 200 });

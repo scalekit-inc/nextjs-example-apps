@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@scalekit-sdk/node": "^2.11.0",
+    "@scalekit-sdk/node": "^2.24.0",
     "jwt-decode": "^4.0.0",
     "next": "15.5.22",
     "react": "^19.1.1",

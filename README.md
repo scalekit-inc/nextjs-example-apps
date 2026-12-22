@@ -60,7 +60,7 @@ Scalekit provides auth and actions on behalf of users, with 1,100+ connectors an
 
 - Node.js (v16 or higher)
 - npm or yarn
-- ScaleKit credentials (client ID and secret)
+- Scalekit credentials (client ID and secret)
 - .env file with required environment variables
 
 ### Installation
@@ -68,7 +68,7 @@ Scalekit provides auth and actions on behalf of users, with 1,100+ connectors an
 1. Clone this repository
 2. Navigate to the desired example directory
 3. Run `npm install` or `yarn` to install dependencies
-4. Create a `.env` file with your ScaleKit credentials (see `.env.example` in each project)
+4. Create a `.env` file with your Scalekit credentials (see `.env.example` in each project)
 5. Run `npm run dev` or `yarn dev` to start the development server
 
 ## Environment Variables
@@ -77,7 +77,7 @@ Each example requires specific environment variables. Check the `.env.example` f
 
 ## Support
 
-For assistance, please contact ScaleKit support or open an issue in this repository.
+For assistance, please contact Scalekit support or open an issue in this repository.
 
 ## Key Features Across All Examples
 
@@ -92,8 +92,8 @@ For assistance, please contact ScaleKit support or open an issue in this reposit
 
 - 📚 [Scalekit Documentation](https://docs.scalekit.com)
 - 🔧 [API Reference](https://docs.scalekit.com/apis/)
-- 🚀 [Full Stack Auth Quickstart](https://docs.scalekit.com/fsa/quickstart/)
-- 🔗 [SSO Integration Guide](https://docs.scalekit.com/sso/quickstart/)
+- 🚀 [Full Stack Auth Quickstart](https://docs.scalekit.com/authenticate/fsa/quickstart/)
+- 🔗 [SSO Integration Guide](https://docs.scalekit.com/authenticate/sso/add-modular-sso/)
 - 💬 [Community Examples](https://github.com/orgs/scalekit-developers/repositories)
 - ⚡ [Next.js Example](https://github.com/scalekit-developers/scalekit-nextjs-demo)
 

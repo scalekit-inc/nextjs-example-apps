@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { NextResponse } from 'next/server';
 import userMockDB from '../webhook/user-access/user_DB'; 
 
 /**
@@ -6,7 +6,7 @@ import userMockDB from '../webhook/user-access/user_DB';
  * - GET: Fetch all users
  */
 
-export async function GET(req: NextRequest) {
+export async function GET() {
     try {
         const users = await userMockDB.getAllUsers();
         return NextResponse.json({ message: 'Users retrieved successfully', users }, { status: 200 });
